@@ -1,6 +1,6 @@
 # Explorer
 
-One HTML file, no build step, no dependencies: browse the 411 Italian DOCG and DOC wine denominations, filter them by region, province, colour and class, search by name, and open a record to see its wine types, grapes and official source.
+One HTML file, no build step, no dependencies: browse the 522 Italian DOCG, DOC and IGT wine denominations, filter them by region, province, colour and class, search by name, and open a record to see its wine types, grapes and official source.
 
 ## Run it
 

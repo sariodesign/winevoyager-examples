@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Italian wine denominations explorer · WineVoyager API example</title>
     <meta name="description"
-        content="Filter the 411 Italian DOCG and DOC wine denominations by region, province and colour. A zero-dependency example for the WineVoyager API.">
+        content="Filter the 522 Italian DOCG, DOC and IGT wine denominations by region, province and colour. A zero-dependency example for the WineVoyager API.">
     <style>
         :root {
             --bg: #fffdf8;
@@ -101,6 +101,7 @@
             color: var(--accent);
         }
         .badge.docg { background: var(--accent); color: #fff; }
+        .badge.igt { border-color: var(--line); color: var(--muted); }
         .badge.showcase { border-color: var(--line); color: var(--muted); font-weight: 600; }
 
         .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,.15); }
@@ -139,7 +140,7 @@
 <body>
     <header>
         <h1>Italian wine denominations</h1>
-        <p>All Italian DOCG and DOC wines, straight from the official regulations. Built on the
+        <p>All Italian DOCG, DOC and IGT wines, straight from the official regulations. Built on the
             <a href="https://api.winevoyager.tours/docs">WineVoyager API</a>, no key needed.</p>
     </header>
 
@@ -164,9 +165,10 @@
             </label>
             <label>Class
                 <select id="f-class">
-                    <option value="">DOCG + DOC</option>
+                    <option value="">All classes</option>
                     <option value="DOCG">DOCG only</option>
                     <option value="DOC">DOC only</option>
+                    <option value="IGT">IGT only</option>
                 </select>
             </label>
         </form>

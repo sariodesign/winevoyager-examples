@@ -1,6 +1,6 @@
 # WineVoyager examples
 
-Small, runnable examples for the [WineVoyager API](https://api.winevoyager.tours/docs) and its [MCP server](https://github.com/sariodesign/winevoyager-mcp): structured data on all 411 Italian DOP wine denominations (79 DOCG, 332 DOC), read from the official MASAF *disciplinari*.
+Small, runnable examples for the [WineVoyager API](https://api.winevoyager.tours/docs) and its [MCP server](https://github.com/sariodesign/winevoyager-mcp): structured data on all 522 Italian wine denominations (79 DOCG, 332 DOC and 111 IGT), read from the official MASAF *disciplinari*.
 
 | Example | What it shows |
 |---|---|
