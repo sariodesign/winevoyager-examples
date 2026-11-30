@@ -69,12 +69,12 @@ Franciacorta Rosé: Pinot nero ≥ 35%, Chardonnay ≤ 65%, Pinot bianco ≤ 50%
 Source: https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000003568 (DM 07.05.2024)
 
 Sangiovese ≥ 80%: Brunello di Montalcino, Chianti Classico
-Note: Only 8 of 411 denominations in scope have grape data at the basic level (the showcase ones), so this list is INCOMPLETE. Say so to the user. ...
+Note: Only 8 of 522 denominations in scope have grape data at the basic level (the showcase ones), so this list is INCOMPLETE. Say so to the user. ...
 ```
 
 ## Full key
 
-A Full key unlocks grapes and wine types for all 411 denominations (free for 60 days during Early Access: support@winevoyager.tours). Put it in your environment or in the client's `env` block, never in a shared config or in git:
+A Full key unlocks grapes and wine types for all 522 denominations (free for 60 days during Early Access: support@winevoyager.tours). Put it in your environment or in the client's `env` block, never in a shared config or in git:
 
 ```bash
 claude mcp add winevoyager -e WINEVOYAGER_API_KEY=your-own-key -- npx -y winevoyager-mcp
